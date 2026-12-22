@@ -49,7 +49,7 @@ My resume is linked [here](/assets/pdf/cv.pdf).
                 <span class="muted">Todd Zickler</span>
         </p>
         <div class="entry-spacer" style="height: 0px;"></div>
-        <p class="entry-meta">arXiv preprint, 2026</p>
+        <p class="entry-meta">International Conference on Learning Representations (ICLR) 2027</p>
         <div class="entry-spacer" style="height: 0px;"></div>
         <p class="entry-links">
              {% include publication-link.html label="Paper" url="https://arxiv.org/pdf/2610.21323" icon="far fa-file-pdf" %}
