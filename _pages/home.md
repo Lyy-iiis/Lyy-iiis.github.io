@@ -237,7 +237,7 @@ My resume is linked [here](/assets/pdf/cv.pdf).
         <div class="entry-spacer" style="height: 2px;"></div>
         <p class="entry-sub">Top 25 Students Nationwide, Only Undergraduate Awardee</p>
         <div class="entry-spacer" style="height: 0px;"></div>
-        <p class="entry-end">Jiqizhixin (Synced), 2026</p>
+        <p class="entry-end">Synced, 2026</p>
     </div>
 </div>
 
