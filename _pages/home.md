@@ -230,6 +230,21 @@ My resume is linked [here](/assets/pdf/cv.pdf).
 
 <div class="row award-entry">
     <div class="column col-logo">
+        <img src="/assets/images/yuncheng.png" alt="Yuncheng Award logo" style="width: 70%;">
+    </div>
+    <div class="column entry-body mid">
+        <p class="entry-title"><b>Yuncheng Award</b></p>
+        <div class="entry-spacer" style="height: 2px;"></div>
+        <p class="entry-sub">Top 25 Students Nationwide, Only Undergraduate Awardee</p>
+        <div class="entry-spacer" style="height: 0px;"></div>
+        <p class="entry-end">Jiqizhixin (Synced), 2026</p>
+    </div>
+</div>
+
+<div class="entry-spacer" style="height: 20px;"></div>
+
+<div class="row award-entry">
+    <div class="column col-logo">
         <img src="/assets/images/sensetime.png" alt="SenseTime logo" style="width: 70%;">
     </div>
     <div class="column entry-body mid">
